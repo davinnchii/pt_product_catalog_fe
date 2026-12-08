@@ -2,7 +2,10 @@ import mobilePhones from '../assets/images/category/mobile-phones.png';
 import tablets from '../assets/images/category/tablets.png';
 import accessories from '../assets/images/category/accessories.png';
 
-export const beLink = 'https://pt-product-catalog-be.onrender.com';
+// Backend URL, set at build time via REACT_APP_API_URL (e.g. https://apple-store-api.vercel.app).
+export const beLink = (
+  process.env.REACT_APP_API_URL || 'http://localhost:3000'
+).replace(/\/+$/, '');
 export const categories = [
   {
     id: 'phones',
